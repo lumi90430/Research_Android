@@ -94,7 +94,7 @@
  - [Burp Suite: Configuring Android Devices](https://portswigger.net/burp/documentation/desktop/mobile/config-android-device)
  - [Manual Deobfuscation in HackTricks](https://book.hacktricks.xyz/mobile-pentesting/android-app-pentesting/manual-deobfuscation)
 
-### :computer: Android Reverse Engineering
+### :computer: Hack
  - [WiFi auditing tools, documented the way you'd actually use them](https://androidre.beacon.host)
  - [Learn the attacks](https://www.hacksplaining.com)
  - [PentestGPT](https://github.com/GreyDGL/PentestGPT)
@@ -105,7 +105,7 @@
  - [Garak](https://github.com/NVIDIA/garak)
  - [Lakera Guard](https://github.com/lakeraai)
 
-### :computer: Hack
+### :computer: Android Reverse Engineering
  - [Android Reverse Engineering Tools](https://hackwifi.surge.sh/wifi)
 
 ### :computer: Other Sources
