@@ -95,7 +95,18 @@
  - [Manual Deobfuscation in HackTricks](https://book.hacktricks.xyz/mobile-pentesting/android-app-pentesting/manual-deobfuscation)
 
 ### :computer: Android Reverse Engineering
- - [Android Reverse Engineering Tools](https://androidre.beacon.host)
+ - [WiFi auditing tools, documented the way you'd actually use them](https://androidre.beacon.host)
+ - [Learn the attacks](https://www.hacksplaining.com)
+ - [PentestGPT](https://github.com/GreyDGL/PentestGPT)
+ - [BurpGPT](https://github.com/aress31/burpgpt)
+ - [Microsoft Security Copilot](https://learn.microsoft.com/en-us/security-copilot)
+ - [Snyk](https://github.com/snyk)
+ - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai)
+ - [Garak](https://github.com/NVIDIA/garak)
+ - [Lakera Guard](https://github.com/lakeraai)
+
+### :computer: Hack
+ - [Android Reverse Engineering Tools](https://hackwifi.surge.sh/wifi)
 
 ### :computer: Other Sources
  - [Youtube: Automotive [01] | Android Boot Process A-Z](https://www.youtube.com/watch?v=WKqvvMZO_2E)
