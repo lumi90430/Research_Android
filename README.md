@@ -94,6 +94,9 @@
  - [Burp Suite: Configuring Android Devices](https://portswigger.net/burp/documentation/desktop/mobile/config-android-device)
  - [Manual Deobfuscation in HackTricks](https://book.hacktricks.xyz/mobile-pentesting/android-app-pentesting/manual-deobfuscation)
 
+### :computer: Android Reverse Engineering
+ - [Android Reverse Engineering Tools](https://androidre.beacon.host)
+
 ### :computer: Other Sources
  - [Youtube: Automotive [01] | Android Boot Process A-Z](https://www.youtube.com/watch?v=WKqvvMZO_2E)
  - [GitHub: Android Kernel Tutorials](https://github.com/ravindu644/Android-Kernel-Tutorials)
